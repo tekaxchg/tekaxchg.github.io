@@ -1,8 +1,8 @@
 {
-  "id": "v-2026-12-16-39ceb3d0",
+  "id": "v-2026-12-16-0d2764ad",
   "schemaVersion": 1,
   "mode": "verified",
-  "generatedAt": "2026-12-16T01:11:29Z",
+  "generatedAt": "2026-12-16T15:58:51Z",
   "trackingSince": "2026-12-04",
   "banks": [
     {
@@ -110,8 +110,8 @@
       "title": "EBL exchange rate table, 2026-12-15",
       "sourceEffectiveDate": "2026-12-15",
       "retrievedAt": "2026-12-16T01:11:29Z",
-      "lastAttemptAt": "2026-12-16T01:11:29Z",
-      "collectionStatus": "successful",
+      "lastAttemptAt": "2026-12-16T15:58:51Z",
+      "collectionStatus": "unchanged",
       "staleAfterDays": 4,
       "evidenceNote": "Read from the \"Currency Exchange Rate\" table in the page's HTML: \"All Card Related Payment: USD 1 = 124.99\".",
       "isFixture": false
@@ -123,8 +123,8 @@
       "title": "City Bank daily exchange rate sheet, 2026-12-15 (circular TD/FER/2026/233)",
       "sourceEffectiveDate": "2026-12-15",
       "retrievedAt": "2026-12-16T01:11:29Z",
-      "lastAttemptAt": "2026-12-16T01:11:29Z",
-      "collectionStatus": "successful",
+      "lastAttemptAt": "2026-12-16T15:58:51Z",
+      "collectionStatus": "unchanged",
       "staleAfterDays": 4,
       "evidenceNote": "Text PDF linked as \"Daily Exchange Rate Sheet 15-12-2026\". USD card rate 124.99 from \"Card Settlement Rate — Payment Rate\". SHA-256 4e0d3334b5c41536… Card refund rate 124.99.",
       "isFixture": false
@@ -136,8 +136,8 @@
       "title": "BRAC Bank daily exchange rate sheet, 2025-10-30 (SL 199/2025 10:28:41 AM)",
       "sourceEffectiveDate": "2025-10-30",
       "retrievedAt": "2026-12-16T01:11:29Z",
-      "lastAttemptAt": "2026-12-16T01:11:29Z",
-      "collectionStatus": "successful",
+      "lastAttemptAt": "2026-12-16T15:58:51Z",
+      "collectionStatus": "unchanged",
       "staleAfterDays": 4,
       "evidenceNote": "Text PDF linked as \"Daily exchange rate as on 2025-10-30\". USD card rate 122.9501 from \"Card Settlement Rate*** — USD/BDT\". SHA-256 a5289c4a6cca599b…",
       "isFixture": false
@@ -149,8 +149,8 @@
       "title": "MTB exchange rate tables on the homepage, 2026-12-15",
       "sourceEffectiveDate": "2026-12-15",
       "retrievedAt": "2026-12-16T01:11:29Z",
-      "lastAttemptAt": "2026-12-16T01:11:29Z",
-      "collectionStatus": "successful",
+      "lastAttemptAt": "2026-12-16T15:58:51Z",
+      "collectionStatus": "unchanged",
       "staleAfterDays": 4,
       "evidenceNote": "Read from the \"Exchange Rates\" tables on the homepage (TT buying, BC selling, cash). MTB publishes no card rate.",
       "isFixture": false
@@ -162,8 +162,8 @@
       "title": "Prime Bank daily exchange rate sheet, 2026-12-15 (circular 230/2026)",
       "sourceEffectiveDate": "2026-12-15",
       "retrievedAt": "2026-12-16T01:11:29Z",
-      "lastAttemptAt": "2026-12-16T01:11:29Z",
-      "collectionStatus": "successful",
+      "lastAttemptAt": "2026-12-16T15:58:51Z",
+      "collectionStatus": "unchanged",
       "staleAfterDays": 4,
       "evidenceNote": "Text PDF linked as \"Rate Sheet 15 Dec 2026\". No separate card rate on this sheet. SHA-256 6ef5fc243196e16b… The sheet says credit card settlement uses the BC selling rate.",
       "isFixture": false
@@ -175,7 +175,7 @@
       "title": "UCB daily exchange rate sheet, 2026-12-03 (circular 2026/233)",
       "sourceEffectiveDate": "2026-12-03",
       "retrievedAt": "2026-12-04T00:52:02Z",
-      "lastAttemptAt": "2026-12-16T01:11:29Z",
+      "lastAttemptAt": "2026-12-16T15:58:51Z",
       "collectionStatus": "fetch_failed",
       "staleAfterDays": 4,
       "evidenceNote": "Text PDF linked as \"Exchange Rates 2026-12-03\". USD card rate 125.9500 from \"All Card Related Payment — Payment Rate\". SHA-256 ace8171635a0da38… Card refund rate 124.9500.",
