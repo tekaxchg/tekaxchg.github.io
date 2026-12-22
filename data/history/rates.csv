@@ -2485,3 +2485,15 @@ date,bank,currency,rate_type,value,source
 2026-12-21,mtb,USD,cash_buy,123.8500,mtb-2026-12-21-7cd27b15
 2026-12-21,mtb,USD,cash_sell,125.2500,mtb-2026-12-21-7cd27b15
 2026-12-21,mtb,USD,tt_clean_buy,124.0000,mtb-2026-12-21-7cd27b15
+2026-12-22,mtb,EUR,bc_sell,135.5781,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,EUR,cash_buy,132.4883,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,EUR,cash_sell,135.5781,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,EUR,tt_clean_buy,132.4883,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,GBP,bc_sell,161.8079,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,GBP,cash_buy,158.3346,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,GBP,cash_sell,161.8079,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,GBP,tt_clean_buy,158.3346,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,USD,bc_sell,125.3000,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,USD,cash_buy,123.9000,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,USD,cash_sell,125.3000,mtb-2026-12-22-06cfbf9e
+2026-12-22,mtb,USD,tt_clean_buy,124.1000,mtb-2026-12-22-06cfbf9e
